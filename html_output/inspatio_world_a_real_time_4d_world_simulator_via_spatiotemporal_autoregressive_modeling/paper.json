@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "paperName": "inspatio_world_a_real_time_4d_world_simulator_via_spatiotemporal_autoregressive_modeling",
-  "title": "InSpatio-World: A Real-Time 4D World Simulator via Spatiotemporal Autoregressive Modeling",
+  "title": "INSPATIO-WORLD: A Real-Time 4D World Simulator via Spatiotemporal Autoregressive Modeling",
   "authors": [],
   "year": 2026,
   "venue": "arXiv preprint",
-  "paperUrl": "https://arxiv.org/abs/2604.07209",
+  "paperUrl": "https://arxiv.org/pdf/2604.07209",
   "participants": [
     {
-      "name": "lyaqiqi",
+      "name": "罗雅淇",
       "github": "lyaqiqi"
     }
   ],
